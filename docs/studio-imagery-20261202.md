@@ -2,23 +2,21 @@
 
 December 2, 2026
 
-The three editorial scenes were generated with the built-in ImageGen tool. They illustrate the company and its products. The Nearby, Night Mode, and World Line screens in the Sightlines walkthrough are authentic app captures.
-
 | Scene | Website artwork |
 | --- | --- |
-| Waterfall masthead | [Wide](../assets/editorial/falls-1920-20261202.webp), [medium](../assets/editorial/falls-1280-20261202.webp), [mobile](../assets/editorial/falls-mobile-20261202.webp), [company share card](../brand/studio-falls-20261202.jpg) |
-| Twofer café | [Large](../assets/editorial/cafe-1320-20261202.webp), [small](../assets/editorial/cafe-700-20261202.webp) |
+| Bakery counter | [Large](../assets/editorial/bakery-counter-1440-20261202.webp), [small](../assets/editorial/bakery-counter-800-20261202.webp), [company share card](../brand/local-business-20261202.jpg) |
+| Twofer campaign | [Original campaign artwork](../assets/editorial/twofer-sample-campaign-20260926.webp) |
 | Sightlines street and horizon | [Large](../assets/editorial/horizon-1320-20261202.webp), [small](../assets/editorial/horizon-700-20261202.webp), [Sightlines share card](../brand/sightlines-horizon-20261202.jpg) |
+
+The bakery and street scenes were generated with the built-in ImageGen tool. The bakery scene illustrates a merchant interaction. The Cedar & Bean poster is Twofer’s own sample campaign. Its file matches the artwork on the public merchant page. [Twofer for businesses](https://www.twoferapp.com/business/start-trial)
+
+The Nearby, Night Mode, and World Line screens in the Sightlines walkthrough are authentic app captures. The company and product pages describe the capabilities documented in both products’ listings. [Twofer for customers](https://www.twoferapp.com/) · [Sightlines for iPhone](https://apps.apple.com/us/app/sightlines-direction-finder/id6808024469)
 
 ## Generation prompts
 
-### Waterfall
+### Bakery counter
 
-Photorealistic-natural. A premium editorial landscape photograph for the masthead of Penguin Falls, an independent software studio. Extra wide landscape 2.4:1. Close aerial oblique view of a broad, low waterfall cascading over three dark basalt ledges angled across the river on the RIGHT two thirds of the frame. Inky deep blue-green water above the rock, soft silver-white water sweeping over the edges, fine restrained mist, rock texture. The LEFT third is quietly shadowed upstream water, very little detail, for placing white type later. Croppable horizontal image; the falls remain identifiable on the right in a phone crop. Refined contemporary travel-journal photography, cool morning daylight, believable long-ish exposure with threads of detail in the water, tactile, subtly filmic. No text, graphics, borders, logos, architecture, people, animals, mountains or sky. Single photograph from edge to edge.
-
-### Twofer
-
-Photorealistic-natural. A contemporary independent magazine's beautifully art directed photograph for a neighborhood discovery app. Horizontal 3:2 photograph. Angled overhead composition of a small muted terracotta red cafe table touched by directional afternoon sunshine. Two different ceramic espresso cups containing creamy flat whites, one pale ivory and one off-white pale sky blue, on saucers, set slightly diagonally opposite one another at a comfortable distance as if two friends have just sat down. A sliver of a bentwood chair at frame edge and subtle long shadows give a real neighborhood café atmosphere. Editorial restrained warm colors, honest ceramic texture, sophisticated shot on color film, grounded natural details, gentle visible imperfections to the crema, not an advertisement. Frame from a little way back so both cups and saucers lie comfortably within central 65% of the image and remain recognizable on mobile and wide cuts. No text, signage, logos, phones, lettering, menus, people or watermarks. Single full-bleed photo.
+Photorealistic-natural. Editorial photograph for the front page of a professional digital marketing company serving independent neighborhood businesses. Landscape 3:2 composition. The viewer is at a real-looking contemporary Texas neighborhood bakery counter. In three-quarter profile a friendly woman café owner in her thirties wearing a charcoal apron over a flax cotton shirt is handing a small plain kraft pastry bag across the counter to a customer seen only from the shoulder and hand at the near frame edge. One bag held naturally from the bottom and top, a simple believable interaction; documentary moment rather than posing for a stock photo. Place the owner at center-right, the counter, a few pastries softly blurred low in the frame and a wall of softly sunlit shop windows behind. Draw the eye to the natural expression and the handoff. Warm limestone, timber, linen, natural skin, brushed metal, a few deep-teal shadows; gentle film grain and beautiful late morning directional light. Wider environmental framing so the face, gesture and bag stay in the central two thirds and crop well to 5:4 desktop or a wide 16:9 phone strip. Premium small-business magazine art direction, natural and quietly confident. No brands, signage, legible text, staged smiles at camera, digital overlays, watermarks, screens, badges or signage. One photograph edge to edge.
 
 ### Sightlines
 
